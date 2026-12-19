@@ -6,7 +6,7 @@ Turn a landscape tablet into a control panel for **Farming Simulator 19**. Switc
 
 *Release 9A previews rendered at 1920 × 1200 with GameTouch 0.1.50 and simulated telemetry. Vehicle names, readings, implements and stations are examples. Equipment icons represent vehicle classes.*
 
-[Browse the dashboards](#dashboard-gallery) · [Installation](#installation) · [Check the connection](#check-the-connection)
+[**Download 9A for Windows**](https://github.com/nathanb87-a11y/FS19-GameTouch-Cockpit/releases/download/v1.0.0/FS19_GameTouch_9A_Rev1.zip) · [Browse the dashboards](#dashboard-gallery) · [Installation](#installation) · [Check the connection](#check-the-connection)
 
 ## Dashboard gallery
 
@@ -37,7 +37,7 @@ Tap an available vehicle card to enter it. A plus sign and number show how many 
 
 **Requirements** — Windows PC, Farming Simulator 19 single-player, GameTouch Controller paired with a tablet, and Python 3.10 or newer available as `python`. No additional Python packages are required.
 
-1. Look in [Releases](https://github.com/nathanb87-a11y/FS19-GameTouch-Cockpit/releases) for the packaged 9A ZIP. If no release is listed, the installer has not yet been posted. GitHub's **Code → Download ZIP** contains the gallery and documentation only.
+1. Download [FS19_GameTouch_9A_Rev1.zip](https://github.com/nathanb87-a11y/FS19-GameTouch-Cockpit/releases/download/v1.0.0/FS19_GameTouch_9A_Rev1.zip) from [Release v1.0.0](https://github.com/nathanb87-a11y/FS19-GameTouch-Cockpit/releases/tag/v1.0.0). Choose the installer ZIP under **Assets**. The automatically generated source archives do not include the ready-to-run installer at the top level.
 2. Run FS19 once to create its settings, then close it. Stop any previous telemetry bridge with Ctrl+C.
 3. Extract the package to a writable folder outside the game's mods folder. Run `1-Install.cmd`. It backs up detected older telemetry exporters under `GameTouchBackups`, installs the mod, applies supported local keyboard bindings and starts the bridge.
 4. Leave the console open. Import `FS19_Switch9A.gt3profile.zip` in the GameTouch PC editor. Select **FS19 Switch 9A** on the tablet.
